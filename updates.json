@@ -3,6 +3,16 @@
     "id": "Create_Clockwork_Empire",
     "versions": [
         {
+            "version": "3.0.0",
+            "name": "3.0.0",
+            "tag_name": "v3.0.0",
+            "released": "2026-12-26T14:30:18Z",
+            "changelog": "### Что изменено в v3.0.0 (3 сезон)\n- Обновлён NeoForge: `21.1.265` → `21.1.268`.\n- Обновлено 56 модов и 6 ресурспаков (Sodium `0.8.15`, ModernFix `5.29.1`, Create Deco `2.2.0`, Create: Radars `5.1.3`, Mekanism & Generators `10.7.20.86`, FTB Quests `2101.1.42`, Apotheosis `8.9.1`, EMF/ETF, Fresh Animations `1.11.3`, Hyper Punchy `2.8`, Vocal Villagers `1.5`, Fluid & Foolish `1.0.2`, Sodium Translations `v9.5.0` и др.).\n- Оставлены на стабильных версиях: `bits_n_bobs 2.2.9`, `Structory: Towers 1.0.16`, `Diorama 0.13.0`.\n- Добавлены моды: `Create: Loconautics 0.1.5BETA`, `Epic Death Screen 1.1.0-beta.2`, `No Duplicate Relics 1.0.0` (запрет одинаковых реликвий и артефактов в слотах Curios/Accessories и автоснятие дубликатов при входе).\n- Удалён мод: `BetterThirdPerson`.\n- Пропатчен `Touch'n Motion 1.0.5` (добавлен переходник `CapeFollow` для совместимости с `Punchy Moves`).\n- `Clockwork Chronicles v0.4.7`: новая траектория падения Эхо-капсул, 5 бесшовных звуков падения, подсказка про сбор всех 3 концовок на одном Монументе, 5 рецептов-мостиков (`Aether`, `AeroWarptics`, `Mekanism`, `Powah`, `Deeper and Darker`).\n- Стражи волн капсул и Монумента заменены на `born_in_chaos_v1:fallen_chaos_knight` и `block_factorys_bosses:soul_skeleton`.\n- `Explosion Overhaul`: снижена длительность контузии (`0.5` → `0.2`), для `minecraft:wither` и `minecraft:wither_skull` выставлен режим `VANILLA`.\n- Вычищены все 55 глав FTB Quests (2 430 квестов): исправлены ссылки, предметы, названия реликвий и модулей MekaSuit, убраны упоминания ATM/ATM10.\n- Исправления ресурсов и рецептов: 13 литейных рецептов `Create Metallurgy`, модель `born_in_chaos_v1:icysweetness`, пустая текстура `createsprings:block/test`, недостающие текстуры листвы `twilightforest:beanstalk_leaves` и `thorn_leaves` для `Immersive Weathering`, убраны 56 старых ATM10-папок в `kubejs/assets/`.\n- Обновлены клиентские конфиги; настройки графики (`options.txt`, `sodium-options.json`) и личные файлы `voicechat` не перезаписываются.",
+            "url": "https://github.com/introllmortal/mindice-modpack/releases/download/v3.0.0/Create_Clockwork_Empire-3.0.0.zip",
+            "download_url": "https://github.com/introllmortal/mindice-modpack/releases/download/v3.0.0/Create_Clockwork_Empire-3.0.0.zip",
+            "downloadUrl": "https://github.com/introllmortal/mindice-modpack/releases/download/v3.0.0/Create_Clockwork_Empire-3.0.0.zip"
+        },
+        {
             "version": "2.2.0",
             "name": "2.2.0",
             "tag_name": "v2.2.0",
