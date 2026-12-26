@@ -3,6 +3,16 @@
     "id": "Create_Clockwork_Empire",
     "versions": [
         {
+            "version": "3.0.1",
+            "name": "3.0.1",
+            "tag_name": "v3.0.1",
+            "released": "2026-12-26T17:56:42Z",
+            "changelog": "## Обновление v3.0.1\n\n- Поднята версия сборки до `3.0.1` с `NeoForge 21.1.268` (`createdeco 2.2.0`, `mru 1.0.48+1.21.1`) — вместе с `Halo Launcher v2.3.9+` автоматически обновляет `mmc-pack.json` до `21.1.268` у игроков, оставшихся на `21.1.265`.\n- Обновлён конфиг `config/diorama/config.json`: `minimap: false`, `quality: \"FAST\"`, `mapSavedChunks: false`, `gpuBaking: false` (убирает фоновое запекание чанков на CPU в качестве `FANCY`).\n- Отключены старые сломанные дубли и удалённые рецепты в `kubejs/data/` (`createsprings:sequenced_assembly/pse`, `createsprings:sequenced_assembly/punchcard`, `create_things_and_misc`: `copper_scaffolding_craft`, `schematic_chair`, `chorus_sail_craft`, `jaboticaba_sail_craft`, `raboutan_sail_c_raft`, `mangrove_sail_craft_backport`).\n- Исправлен рецепт `create_things_and_misc:netheriteportablewithlecraft` (добавлен шаблон `minecraft:netherite_upgrade_smithing_template` вместо пустого массива).\n- На сервере удалены 3 остаточных рецепта Season 2 (`kubejs/data/kubejs/recipe/*lead_block*`).",
+            "url": "https://github.com/introllmortal/mindice-modpack/releases/download/v3.0.1/Create_Clockwork_Empire-3.0.1.zip",
+            "download_url": "https://github.com/introllmortal/mindice-modpack/releases/download/v3.0.1/Create_Clockwork_Empire-3.0.1.zip",
+            "downloadUrl": "https://github.com/introllmortal/mindice-modpack/releases/download/v3.0.1/Create_Clockwork_Empire-3.0.1.zip"
+        },
+        {
             "version": "3.0.0",
             "name": "3.0.0",
             "tag_name": "v3.0.0",
